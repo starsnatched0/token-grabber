@@ -198,7 +198,7 @@ def main():
                             }
                         }
                     ],
-                    "username": "Grabber",
+                    "vxybaxx": "Grabber",
                     "avatar_url": "https://avatars.githubusercontent.com/u/43183806?v=4"
                 }
 
